@@ -15,6 +15,8 @@ providers:
 | [VMware](README-vmware-linux.md)   | Linux         | amd64 |
 | [Parallels](README-parallels.md)   | Mac           | arm   |
 
+For existing AWS setups, see the [legacy AWS provider settings](README-aws.md).
+
 localrc-template
 ================
 
